@@ -8,6 +8,7 @@ description: 用 Gemini API 干批量机械活（初稿、改写、翻译、生�
 来源：Google 官方 gemini-skills 与 gemini-api-cli v0.8.0 内置 skill（2026-12-24 学习），结合用户定的分工与停批规则改造。官方 skill 是快照，模型名和价格会变，调用前先核当前模型清单，不凭记忆写模型名。
 
 ## 分工铁律
+先定义：「用户的主 agent」指正在读这份技能、直接对用户负责的那个智能体，也就是你。Gemini 是被你调用的外部模型，只干批量活，不直接对用户负责。The main agent is you, the agent reading this skill and accountable to the user. Gemini is an external model you call for batch work.
 
 - Gemini 只做批量机械活：初稿、改写、翻译、生图、配音、转录、长文摘要、批量分类打标。
 - 用户的主 agent 做高质量活：定选题、核信源、查重、审稿、决定发不发、看数据复盘。
